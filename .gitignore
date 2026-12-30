@@ -67,3 +67,4 @@ backend/config/reference.php
 /frontend/.env
 /frontend/.env.production
 /frontend/.env.qa
+.env
