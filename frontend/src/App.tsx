@@ -7,6 +7,9 @@ import { ProductDetail } from './app/pages/ProductDetail';
 import { Login } from './app/pages/Login';
 import { Register } from './app/pages/Register';
 import { NotFound } from './app/pages/NotFound';
+import { Nosotros } from './app/pages/Nosotros';
+import { Contacto } from './app/pages/Contacto';
+import { Legal } from './app/pages/Legal';
 import { AdminDashboard } from './app/pages/admin/AdminDashboard';
 import { AdminPedidos } from './app/pages/admin/AdminPedidos';
 import ProductManagement from './app/pages/admin/ProductManagement';
@@ -37,6 +40,9 @@ export default function App() {
             <Route index element={<Home />} />
             <Route path="catalog" element={<Catalog />} />
             <Route path="product/:id" element={<ProductDetail />} />
+            <Route path="nosotros" element={<Nosotros />} />
+            <Route path="contacto" element={<Contacto />} />
+            <Route path="legal" element={<Legal />} />
 
             {/* Ruta protegida exclusiva para Clientes logueados */}
             <Route element={<ProtectedClienteRoute />}>
