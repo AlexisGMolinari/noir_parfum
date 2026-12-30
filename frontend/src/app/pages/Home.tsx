@@ -1,13 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { favoritos } from '../services/api';
-import { isClienteAuthenticated } from '../services/api';
+import { favoritos, isClienteAuthenticated } from '../../services/api';
 import { PerfumeCard } from '../components/noir/PerfumeCard';
 import { VistaRapidaModal } from '../components/noir/VistaRapidaModal';
 import {
   PerfumeDetalle, destacados, porId, FAMILIAS, FAMILIA_IMAGENES, FAMILIA_SUBTITULOS,
   COLECCIONES, COLECCIONES_IMAGENES,
-} from '../data/noir';
+} from '../../data/noir';
 
 const CONCENTRACIONES = [
   { n: 30, titulo: 'Extrait de parfum', texto: 'La más densa. Unas gotas duran todo el día.' },

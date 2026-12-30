@@ -261,7 +261,7 @@ export function Header() {
 
           <button
             className="icono-btn menu-btn"
-            aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}}
+            aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}

@@ -1,12 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { toast } from 'sonner';
-import { favoritos, carrito, isClienteAuthenticated } from '../services/api';
+import { favoritos, carrito, isClienteAuthenticated } from '../../services/api';
 import { PerfumeCard } from '../components/noir/PerfumeCard';
 import {
-  PerfumeDetalle, porId, relacionados, dinero, fmtNombre,
-  MULTIPLICADORES_ML, precioFormato,
-} from '../data/noir';
+  porId, relacionados, dinero, fmtNombre, precioFormato,
+} from '../../data/noir';
 
 const VISTAS = ['Frente', 'Perfil', 'Detalle'];
 

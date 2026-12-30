@@ -1,13 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { favoritos } from '../services/api';
-import { isClienteAuthenticated } from '../services/api';
+import { favoritos, isClienteAuthenticated } from '../../services/api';
 import { PerfumeCard } from '../components/noir/PerfumeCard';
 import { VistaRapidaModal } from '../components/noir/VistaRapidaModal';
 import {
   PerfumeDetalle, PERFUMES, dinero, norm, fmtTipo,
   ORIGENES, GENEROS, FAMILIAS, COLECCIONES,
-} from '../data/noir';
+} from '../../data/noir';
 
 const PRECIO_MAX = 320000;
 const POR_PAGINA = 6;
