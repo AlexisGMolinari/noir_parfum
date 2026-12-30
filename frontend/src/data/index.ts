@@ -36,12 +36,6 @@ export interface Marca {
     activo: number; // 1 = activa, 0 = inactiva
 }
 
-export interface Color {
-    id: number;
-    nombre: string;
-    codigo_hax: string; // código hexadecimal, ej. "#1E3A8A"
-    activo: number; // 1 = activo, 0 = inactivo
-}
 
 export interface Producto {
     id: number;
@@ -53,7 +47,6 @@ export interface Producto {
     precio: number;
     precio_oferta: number | null;
     precio_lista: number;
-    calibre?: number | string | null;
     puente?: number | string | null;
     imagen_principal: string;
     destacado: number | null;
