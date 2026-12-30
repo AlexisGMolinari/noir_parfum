@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo | Noir Parfum</title><link rel="icon" href="img/iconos/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css"><link rel="stylesheet" href="css/animaciones.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/inmersivo.css"><link rel="stylesheet" href="css/tema.css"></head>
+<body><header id="cabecera"></header>
+<main><div class="barra"><div><p class="migas"><a href="index.html">Inicio</a> • Catálogo • <b>Todas las fragancias</b></p><h1 class="chip" id="total" aria-live="polite"></h1></div><button class="btn" id="ver-filtros" aria-expanded="false">Filtros</button><select id="orden" aria-label="Ordenar"><option value="">Ordenar por: Relevancia</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="az">Nombre: A a Z</option></select></div>
+<div class="tienda"><aside class="filtros"><div class="f-tit"><b>FILTROS</b><button class="link" id="limpiar">Limpiar filtros</button></div><details open><summary>Origen</summary><div id="origen"></div></details><details open><summary>Formato</summary><div id="formato"></div></details><details open><summary>Familia olfativa</summary><div id="familia"></div></details><details open><summary>Intensidad</summary><div id="conc"></div></details><details open><summary>Precio</summary><label>Hasta <output id="pv"></output></label><input id="precio" type="range" min="90000" max="320000" step="10000" value="320000" aria-label="Precio máximo"></details><details><summary>Colección</summary><div id="marca"></div></details><details><summary>Género</summary><div id="genero"></div></details><label><input id="solofav" type="checkbox"> Solo favoritos</label></aside>
+<section><div class="grilla" id="grilla"></div><div class="paginas" id="paginas" role="navigation" aria-label="Páginas"></div></section></div><dialog id="modal" data-lenis-prevent></dialog></main>
+<footer id="pie"></footer>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script><script src="js/productos.js"></script><script src="js/favoritos.js"></script><script src="js/carrito.js"></script><script src="js/catalogo.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="js/animaciones.js"></script>
+</body></html>

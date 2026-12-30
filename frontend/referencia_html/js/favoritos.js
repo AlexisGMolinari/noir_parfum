@@ -1,0 +1,3 @@
+function pintarFavoritos(){const f=leer('favoritos');$('#nfav').textContent=f.length;document.querySelectorAll('[data-fav]').forEach(b=>{const s=f.includes(+b.dataset.fav);b.classList.toggle('activo',s);b.setAttribute('aria-pressed',s)})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(!b)return;let f=leer('favoritos');const id=+b.dataset.fav,s=f.includes(id);f=s?f.filter(x=>x!==id):[...f,id];guardar('favoritos',f);pintarFavoritos();aviso(s?'Quitado de favoritos':'Guardado en favoritos');document.dispatchEvent(new Event('favoritos'))});
+addEventListener('storage',pintarFavoritos);addEventListener('pageshow',pintarFavoritos);
