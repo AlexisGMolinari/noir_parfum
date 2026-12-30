@@ -1,0 +1,12 @@
+@media(max-width:899px){
+#menu{display:block;order:3}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--negro);padding:1.5rem 5vw;gap:1rem}
+.abierto nav{display:flex}.iconos{margin-left:auto}
+.hero,.ficha,.tres,dialog[open]{grid-template-columns:1fr}#frasco{height:48vh}.visor{height:420px}
+.pista{width:auto;flex-direction:column;min-height:0}.panel:nth-child(odd){transform:none}
+.fila{grid-template-columns:70px 1fr auto}.sec{padding:4rem 5vw}}
+@media(max-width:480px){.logo{font-size:1.3rem}.filtros>*{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+@media(max-width:1100px){#destacados{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:899px){.hero,.titular,.oficio{grid-template-columns:1fr}.titular>div{padding-left:0}.titular>div::before{display:none}.oficio>div:first-child{text-align:left}.cifras{display:flex;gap:1.5rem;flex-wrap:wrap}.iconos{gap:.8rem}}
+@media(max-width:560px){#destacados{grid-template-columns:1fr}.tiras{flex-direction:column;height:720px}}
